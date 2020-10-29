@@ -1,3 +1,3 @@
 # Use Case
 
-![pic](file:///C:/Users/punia/OneDrive/Desktop/pic1.png)
+![user login](https://github.com/Akwinder/Incredible_VJshopping/blob/main/pic1.png)
