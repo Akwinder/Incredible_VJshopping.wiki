@@ -1,3 +1,4 @@
+*
 # Project Schedule 
 		## Feature	 			                ##  Team Member		    ## Points 
 ### 1        Customer (login+ Registration)	                         Gaurav Rana		        2.5
