@@ -1,1 +1,1 @@
-![sequence diagram](https://github.com/Akwinder/Incredible_VJshopping/blob/main/sequence%20diagram.PNG)
+![shopping cart use case](https://github.com/Akwinder/Incredible_VJshopping/blob/main/shopping%20cart.PNG)![sequence diagram](https://github.com/Akwinder/Incredible_VJshopping/blob/main/sequence%20diagram.PNG)
