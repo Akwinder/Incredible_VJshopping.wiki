@@ -1,0 +1,1 @@
+![sequence diagram](https://github.com/Akwinder/Incredible_VJshopping/blob/main/sequence%20diagram.PNG)
